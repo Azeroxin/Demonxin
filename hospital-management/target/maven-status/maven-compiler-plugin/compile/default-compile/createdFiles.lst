@@ -1,0 +1,15 @@
+hospital\Doctor.class
+hospital\HospitalApiServer$BillsHandler.class
+hospital\HospitalApiServer$PatientsHandler.class
+hospital\HospitalManagementUI.class
+hospital\HospitalApiServer$CreateAppointmentHandler.class
+hospital\HospitalManagementSystem.class
+hospital\Appointment.class
+hospital\Bill.class
+hospital\HospitalApiServer$DoctorsHandler.class
+hospital\HospitalApiServer$AppointmentsHandler.class
+hospital\HospitalApiServer$CreateBillHandler.class
+hospital\HospitalApiServer$RegisterHandler.class
+hospital\HospitalApiServer$StaticFileHandler.class
+hospital\Patient.class
+hospital\HospitalApiServer.class

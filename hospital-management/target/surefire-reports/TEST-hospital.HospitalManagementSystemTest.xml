@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="hospital.HospitalManagementSystemTest" time="0.145" tests="5" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="GBK"/>
+    <property name="java.class.path" value="D:\One Piece\Demonxin\hospital-management\target\test-classes;D:\One Piece\Demonxin\hospital-management\target\classes;C:\Users\Azero\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\Azero\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Azero\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\Azero\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Azero\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\Azero\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="user.timezone" value="Asia/Shanghai"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CN"/>
+    <property name="sun.boot.library.path" value="C:\Users\Public\jdk\21\jdk-21.0.10\bin"/>
+    <property name="sun.java.command" value="C:\Users\Azero\AppData\Local\Temp\surefire15555505932109364717\surefirebooter-20260715114150172_3.jar C:\Users\Azero\AppData\Local\Temp\surefire15555505932109364717 2026-07-15T11-41-49_614-jvmRun1 surefire-20260715114150172_1tmp surefire_0-20260715114150172_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\One Piece\Demonxin\hospital-management\target\test-classes;D:\One Piece\Demonxin\hospital-management\target\classes;C:\Users\Azero\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\Azero\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Azero\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\Azero\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Azero\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\Azero\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Azero"/>
+    <property name="user.language" value="zh"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Users\Public\jdk\21\jdk-21.0.10"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\One Piece\Demonxin\hospital-management"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Azero\AppData\Local\Temp\surefire15555505932109364717\surefirebooter-20260715114150172_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.10+7-LTS"/>
+    <property name="user.name" value="Azero"/>
+    <property name="stdout.encoding" value="GBK"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Microsoft-13106404"/>
+    <property name="localRepository" value="C:\Users\Azero\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\Azero\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.10"/>
+    <property name="user.dir" value="D:\One Piece\Demonxin\hospital-management"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="GBK"/>
+    <property name="java.library.path" value="C:\Users\Public\jdk\21\jdk-21.0.10\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Users\Public\jdk\21\jdk-21.0.10\bin;C:\Users\Public\maven\maven-3.10.0-rc-1\bin;C:\Users\Public\jdk\21\jdk-21.0.10\bin;C:\Users\Public\maven\maven-3.10.0-rc-1\bin;C:\Users\Public\jdk\21\jdk-21.0.10\bin;C:\Users\Public\maven\maven-3.10.0-rc-1\bin;C:\Users\Public\jdk\21\jdk-21.0.10\bin;C:\Users\Public\maven\maven-3.10.0-rc-1\bin;C:\Users\Public\jdk\21\jdk-21.0.10\bin;C:\Users\Public\maven\maven-3.10.0-rc-1\bin;C:\Users\Public\jdk\21\jdk-21.0.10\bin;C:\Users\Public\maven\maven-3.10.0-rc-1\bin;C:\Users\Public\jdk\21\jdk-21.0.10\bin;C:\Users\Public\maven\maven-3.10.0-rc-1\bin;c:\Users\Azero\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\Azero\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\ProgramData\Oracle\Java\javapath;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Intel\iCLS Client\;C:\Program Files\Intel\iCLS Client\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon\;C:\Windows\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Program Files\Java\jdk-17.0.1\bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\MySQL\MySQL Server 5.5\bin;C:\Program Files\nodejs;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Users\Azero\.local\bin;C:\Users\Azero\AppData\Local\Microsoft\WindowsApps;C:\Users\Azero\AppData\Local\GitHubDesktop\bin;C:\ProgramData\Azero\GitHubDesktop\bin;C:\Users\Azero\AppData\Local\Programs\Microsoft VS Code\bin;c:\Users\Azero\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;c:\Users\Azero\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="GBK"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="21.0.10+7-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testRegisterPatient" classname="hospital.HospitalManagementSystemTest" time="0.069"/>
+  <testcase name="testDiagnosePatient" classname="hospital.HospitalManagementSystemTest" time="0.004"/>
+  <testcase name="testInvalidAppointment" classname="hospital.HospitalManagementSystemTest" time="0.003"/>
+  <testcase name="testCreateBillAndPay" classname="hospital.HospitalManagementSystemTest" time="0.009"/>
+  <testcase name="testCreateAppointment" classname="hospital.HospitalManagementSystemTest" time="0.003"/>
+</testsuite>
