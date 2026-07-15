@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>医院管理系统</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f7f9fc; color: #333; margin: 0; padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; }
+        h1 { text-align: center; margin-bottom: 24px; }
+        .panel { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); padding: 18px; margin-bottom: 20px; }
+        .panel h2 { margin-top: 0; }
+        label { display: block; margin: 12px 0 6px; font-weight: 500; }
+        input, select, button { width: 100%; padding: 10px; margin-top: 4px; border: 1px solid #d9e1ec; border-radius: 6px; }
+        button { background: #4678f1; color: #fff; cursor: pointer; border: none; }
+        button:hover { background: #3b6ce0; }
+        .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+        .list { max-height: 260px; overflow-y: auto; margin-top: 10px; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px; background: #fafbff; }
+        .list-item { margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid #e2e8f0; }
+        .list-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        .message { margin-top: 12px; padding: 12px; background: #eef5ff; border: 1px solid #c9daf8; border-radius: 6px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>医院管理系统</h1>
+        <div class="grid">
+            <div class="panel">
+                <h2>患者挂号</h2>
+                <label>姓名</label>
+                <input id="patientName" placeholder="请输入姓名" />
+                <label>年龄</label>
+                <input id="patientAge" type="number" min="0" placeholder="请输入年龄" />
+                <label>性别</label>
+                <select id="patientGender">
+                    <option value="男">男</option>
+                    <option value="女">女</option>
+                </select>
+                <label>联系电话</label>
+                <input id="patientContact" placeholder="请输入联系电话" />
+                <button onclick="registerPatient()">挂号</button>
+                <div id="registerMessage" class="message" style="display:none"></div>
+            </div>
+
+            <div class="panel">
+                <h2>预约医生</h2>
+                <label>患者ID</label>
+                <input id="appointmentPatientId" type="number" placeholder="请输入患者ID" />
+                <label>医生</label>
+                <select id="appointmentDoctor"></select>
+                <label>日期</label>
+                <input id="appointmentDate" type="date" />
+                <label>时间</label>
+                <input id="appointmentTime" type="time" />
+                <button onclick="createAppointment()">预约</button>
+                <div id="appointmentMessage" class="message" style="display:none"></div>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="panel">
+                <h2>医生列表</h2>
+                <div id="doctorList" class="list"></div>
+            </div>
+            <div class="panel">
+                <h2>患者列表</h2>
+                <div id="patientList" class="list"></div>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="panel">
+                <h2>预约列表</h2>
+                <div id="appointmentList" class="list"></div>
+            </div>
+            <div class="panel">
+                <h2>账单管理</h2>
+                <label>患者ID</label>
+                <input id="billPatientId" type="number" placeholder="请输入患者ID" />
+                <label>金额</label>
+                <input id="billAmount" type="number" min="0" placeholder="请输入金额" />
+                <button onclick="createBill()">生成账单</button>
+                <div id="billMessage" class="message" style="display:none"></div>
+                <div style="margin-top:16px">
+                    <button onclick="loadBills()">刷新账单</button>
+                </div>
+                <div id="billList" class="list"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="hospital.js"></script>
+</body>
+</html>
